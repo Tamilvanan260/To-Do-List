@@ -5,7 +5,7 @@ function Todoitem(props) {
 
     const handleDelete=(revomeid)=>{
         var temArr = activityArr.filter((value)=>{
-            if(value.id == revomeid){
+            if(value.id === revomeid){
                 return false
             }else{
                 return true

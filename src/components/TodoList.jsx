@@ -1,4 +1,3 @@
-import { useState } from "react";
 import Todoitem from "./Todoitem"
 
 function ToDoList(props) {
@@ -11,7 +10,7 @@ function ToDoList(props) {
             <div className="bg-[#BDB4EA] border rounded-md p-2 flex-grow">
                 <h1 className="text-2xl font-medium mb-2">Today's Activity</h1>
                 {
-                    activityArr.length == 0?<p>You haven't added your activity yet</p> : null
+                    activityArr.length === 0?<p>You haven't added your activity yet</p> : null
                 }
                 
                 {
