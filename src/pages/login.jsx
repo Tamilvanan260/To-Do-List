@@ -2,13 +2,12 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-
 function Login(props) {
 
     const navigate = useNavigate()
 
-    const [eusername, setEuserName] = useState()
-    const [euserpassword, setEuserPassword] = useState()
+    const [eusername, setEuserName] = useState("")
+    const [euserpassword, setEuserPassword] = useState("")
 
     const [ruser, setRuser] = useState(true)
 

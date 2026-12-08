@@ -9,8 +9,8 @@ function Signup(props) {
     const user = props.user
     const setNameUser = props.setNameUser
 
-    const [eusername, setEuserName] = useState()
-    const [euserpassword, setEuserPassword] = useState()
+    const [eusername, setEuserName] = useState("")
+    const [euserpassword, setEuserPassword] = useState("")
 
     function handleUname(evt) {
         setEuserName(evt.target.value)
