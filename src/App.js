@@ -1,33 +1,35 @@
-import Header from './components/Header';
-import Card from './components/Card';
-import ToDoContainer from './components/ToDoContainer';
+import { useState } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
+import Signup from "./pages/signup"
+import Login from './pages/login';
+import Landing from './pages/landing';
 
 
 
 function App() {
+
+  const [user, setNameUser] = useState([
+        {
+            username:"Jhon",
+            password:"123"
+        }
+    ])
   return (
-    <div className="bg-black p-10 "  >
-      <div className="bg-[#EFEFEF] p-10 rounded-md ">
-        {/* {header} */}
-        <Header></Header>
+    <div>
+      
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<Signup user={user} setNameUser={setNameUser} />}></Route>
+          <Route path='/login' element={<Login user={user} setNameUser={setNameUser} />}></Route>
+          <Route path='/landing' element={<Landing />}></Route>
 
-        {/* {Card} */}
-        <div className='flex justify-between gap-7 my-5 flex-wrap' >
-          <Card bgcolor={"#8272DA"} title={"23"} subtitle={"Chennai"}></Card>
-          <Card bgcolor={"#FD6663"} title={"December 20"} subtitle={"14:20:08"}></Card>
-          <Card bgcolor={"#FC8201"} title={"Built Using"} subtitle={"React"}></Card>
-        </div>
+        </Routes>
+      </BrowserRouter>
 
-        {/* {ToDo Container} */}
-        <ToDoContainer></ToDoContainer>
-
-
-
-
-      </div>
     </div>
-  );
+  )
 }
-
+    
+ 
 export default App;
